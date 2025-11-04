@@ -1,0 +1,17 @@
+name: metadata_api
+version: 1.0.0
+
+authors:
+  - See My Data Team
+
+crystal: ">= 1.9.0"
+
+dependencies:
+  kemal:
+    github: kemalcr/kemal
+    version: ~> 1.0
+
+targets:
+  metadata_api:
+    main: src/metadata_api.cr
+
